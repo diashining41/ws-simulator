@@ -12,7 +12,7 @@ AI와 대전하거나, PC·휴대폰끼리 온라인으로 대전하거나, 한 
 | 모바일 | [WS_Simulator_0.15.4_Android.zip](https://github.com/diashining41/ws-simulator/releases/download/v0.15.4/WS_Simulator_0.15.4_Android.zip) | Android 8.0 이상, ARM64 |
 | 모바일 (APK만) | [WSSimulator_0.15.4.apk](https://github.com/diashining41/ws-simulator/releases/download/v0.15.4/WSSimulator_0.15.4.apk) | 위와 같음 |
 
-0.8부터 앱이 새 카드 데이터와 새 버전을 스스로 받습니다(자동 업데이트). 0.8 이상을 쓰고 있다면 앱을 켜기만 하면 0.15.4을 받습니다. 0.7 이전 판을 쓰고 있거나 자동 업데이트가 되지 않으면 0.15.4을 한 번만 직접 받아 설치하면 됩니다.
+0.8부터 앱이 새 카드 데이터와 새 버전을 스스로 받습니다(자동 업데이트). 0.8 이상을 쓰고 있다면 앱을 켜기만 하면 0.15.4를 받습니다. 0.7 이전 판을 쓰고 있거나 자동 업데이트가 되지 않으면 0.15.4를 한 번만 직접 받아 설치하면 됩니다.
 
 ## 설치
 
